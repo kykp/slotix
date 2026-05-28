@@ -1,0 +1,26 @@
+.card {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--tg-theme-secondary-bg-color);
+  color: var(--tg-theme-text-color);
+}
+
+.interactive {
+  cursor: pointer;
+  transition:
+    opacity 0.15s ease,
+    transform 0.1s ease;
+}
+
+.interactive:active {
+  opacity: 0.85;
+  transform: scale(0.99);
+}
+
+.glass {
+  background: color-mix(in srgb, var(--tg-theme-secondary-bg-color) 75%, transparent);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}

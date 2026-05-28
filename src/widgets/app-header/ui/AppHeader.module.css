@@ -1,0 +1,75 @@
+.header {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 var(--page-padding-x);
+  padding-top: var(--safe-area-top);
+  border-bottom: 1px solid var(--tg-theme-section-separator-color);
+  background: var(--tg-theme-bg-color);
+}
+
+.left {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  min-width: 44px;
+}
+
+.right {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.brand {
+  color: var(--tg-theme-text-color);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.iconButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--tg-theme-secondary-bg-color);
+  color: var(--tg-theme-text-color);
+  cursor: pointer;
+  transition:
+    opacity 0.15s ease,
+    transform 0.1s ease;
+}
+
+.iconButton:active {
+  opacity: 0.8;
+  transform: scale(0.95);
+}
+
+.avatarButton {
+  display: inline-flex;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    opacity 0.15s ease,
+    transform 0.1s ease;
+}
+
+.avatarButton:active:not(:disabled) {
+  opacity: 0.85;
+  transform: scale(0.95);
+}
+
+.avatarButton:disabled {
+  cursor: default;
+}

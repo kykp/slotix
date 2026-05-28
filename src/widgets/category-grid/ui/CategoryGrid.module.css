@@ -1,0 +1,59 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  width: 100%;
+}
+
+.item {
+  display: flex;
+  justify-content: center;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--tg-theme-text-color);
+  cursor: pointer;
+  transition:
+    opacity 0.15s ease,
+    transform 0.1s ease;
+}
+
+.tile:active {
+  opacity: 0.85;
+  transform: scale(0.97);
+}
+
+.iconBox {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--tg-theme-secondary-bg-color);
+  color: var(--tg-theme-accent-text-color);
+}
+
+.active .iconBox {
+  background: color-mix(in srgb, var(--tg-theme-accent-text-color) 18%, transparent);
+}
+
+.label {
+  color: var(--tg-theme-subtitle-text-color);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.active .label {
+  color: var(--tg-theme-accent-text-color);
+}

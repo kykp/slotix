@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.title {
+  margin: 0;
+  color: var(--tg-theme-section-header-text-color);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  color: var(--tg-theme-link-color);
+  font-size: 13px;
+}

@@ -1,0 +1,33 @@
+.badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.1px;
+}
+
+.neutral {
+  background: var(--tg-theme-secondary-bg-color);
+  color: var(--tg-theme-hint-color);
+}
+
+.accent {
+  background: color-mix(in srgb, var(--tg-theme-accent-text-color) 14%, transparent);
+  color: var(--tg-theme-accent-text-color);
+}
+
+.success {
+  background: color-mix(in srgb, #34c759 14%, transparent);
+  color: #34c759;
+}
+
+.destructive {
+  background: color-mix(in srgb, var(--tg-theme-destructive-text-color) 14%, transparent);
+  color: var(--tg-theme-destructive-text-color);
+}

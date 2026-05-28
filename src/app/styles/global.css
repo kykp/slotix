@@ -1,0 +1,18 @@
+@import './variables.css';
+@import './reset.css';
+
+body {
+  background: var(--app-frame-bg);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  max-width: var(--app-max-width);
+  height: 100%;
+  margin: 0 auto;
+  background: var(--tg-theme-bg-color);
+  box-shadow: 0 0 32px rgba(0, 0, 0, 0.4);
+}

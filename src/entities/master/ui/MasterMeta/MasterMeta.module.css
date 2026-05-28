@@ -1,0 +1,20 @@
+.meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.star {
+  color: #f5a623;
+}
+
+.rating {
+  color: var(--tg-theme-text-color);
+  font-weight: 500;
+}
+
+.reviews {
+  color: var(--tg-theme-hint-color);
+}

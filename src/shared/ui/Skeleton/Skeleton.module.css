@@ -1,0 +1,21 @@
+.skeleton {
+  display: inline-block;
+  background: linear-gradient(
+    90deg,
+    var(--tg-theme-secondary-bg-color) 0%,
+    color-mix(in srgb, var(--tg-theme-secondary-bg-color) 60%, var(--tg-theme-hint-color) 40%) 50%,
+    var(--tg-theme-secondary-bg-color) 100%
+  );
+  background-size: 200% 100%;
+  opacity: 0.7;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

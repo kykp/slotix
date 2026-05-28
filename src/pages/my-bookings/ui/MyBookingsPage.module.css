@@ -1,0 +1,70 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  padding: 16px var(--page-padding-x) 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  margin: 0;
+  color: var(--tg-theme-text-color);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  padding: 24px;
+  text-align: center;
+}
+
+.emptyIcon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 8px;
+  border-radius: 16px;
+  background: var(--tg-theme-secondary-bg-color);
+  color: var(--tg-theme-accent-text-color);
+}
+
+.emptyTitle {
+  margin: 0;
+  color: var(--tg-theme-text-color);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.emptyHint {
+  margin-bottom: 12px;
+  color: var(--tg-theme-hint-color);
+  font-size: 13px;
+  line-height: 1.4;
+}
